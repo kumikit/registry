@@ -59,3 +59,14 @@ api = "^0.2"
 spawn = ["claude"]
 files = "none"
 tools = true
+
+[[versions]]
+version = "0.3.0"
+url = "https://github.com/kumikit/kumikit-plugin-agents/releases/download/provider-claude-v0.3.0/kumikit.provider-claude-0.3.0.kkp"
+sha256 = "852e547769f8457e428f1c4eb89ef06a38a0ef289c7c0dac9de7535c2103112f"
+api = "^0.2"
+
+[versions.permissions]
+spawn = ["claude"]
+files = "none"
+tools = true
