@@ -1,0 +1,15 @@
+id = "kumikit.files"
+name = "Files"
+description = "Read-only file tree listing, file reading, fuzzy path finding, full-text search and change notifications."
+repository = "https://github.com/kumikit/kumikit-plugin-workbench"
+license = "MIT"
+kind = ["integration"]
+
+[[versions]]
+version = "0.1.0"
+url = "https://github.com/kumikit/kumikit-plugin-workbench/releases/download/files-v0.1.0/kumikit.files-0.1.0.kkp"
+sha256 = "965c86f48f1724bb8522a8747fbcbdf9d366cc89085a4cee4ca552a7afc1a09a"
+api = "^0.2"
+
+[versions.permissions]
+files = "read-workspace"

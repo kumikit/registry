@@ -1,0 +1,16 @@
+id = "kumikit.terminal"
+name = "Terminal"
+description = "Opens kernel-owned interactive PTY shells in the active workspace or thread worktree."
+repository = "https://github.com/kumikit/kumikit-plugin-workbench"
+license = "MIT"
+kind = ["integration"]
+
+[[versions]]
+version = "0.1.0"
+url = "https://github.com/kumikit/kumikit-plugin-workbench/releases/download/terminal-v0.1.0/kumikit.terminal-0.1.0.kkp"
+sha256 = "037b722b5a0c24354c8049e624b22a790cce1f8385a66faa63889cbab47a0097"
+api = "^0.2"
+
+[versions.permissions]
+pty = ["$SHELL", "bash", "cmd.exe", "fish", "powershell", "pwsh", "sh", "zsh"]
+files = "none"

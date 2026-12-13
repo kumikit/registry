@@ -10,4 +10,8 @@ ids = [
   "kumikit.ui-git",
   "kumikit.github",
   "kumikit.schedules",
+  "kumikit.terminal",
+  "kumikit.ui-terminal",
+  "kumikit.files",
+  "kumikit.ui-files",
 ]

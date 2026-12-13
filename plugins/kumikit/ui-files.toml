@@ -1,0 +1,14 @@
+id = "kumikit.ui-files"
+name = "Files"
+description = "Browse, search and preview files in the active workspace or thread worktree."
+repository = "https://github.com/kumikit/kumikit-plugin-workbench"
+license = "MIT"
+kind = ["ui"]
+
+[[versions]]
+version = "0.1.0"
+url = "https://github.com/kumikit/kumikit-plugin-workbench/releases/download/ui-files-v0.1.0/kumikit.ui-files-0.1.0.kkp"
+sha256 = "505ba5f5af60a82c58175e3f11af1ff6495755005cff140f0010eba2026fed7a"
+api = "^0.1.12"
+isolation = "iframe"
+requires-core = ["kumikit.files@^0.1"]
