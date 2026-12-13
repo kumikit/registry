@@ -1,0 +1,14 @@
+id = "kumikit.ui-terminal"
+name = "Terminal"
+description = "Interactive terminal tabs powered by xterm.js and kernel-owned PTY sessions from kumikit.terminal."
+repository = "https://github.com/kumikit/kumikit-plugin-workbench"
+license = "MIT"
+kind = ["ui"]
+
+[[versions]]
+version = "0.1.0"
+url = "https://github.com/kumikit/kumikit-plugin-workbench/releases/download/ui-terminal-v0.1.0/kumikit.ui-terminal-0.1.0.kkp"
+sha256 = "2995709ec65f7b88af7db3d4755da6aa2c69464d553b7a5d7eea73a465baa72d"
+api = "^0.1.12"
+isolation = "iframe"
+requires-core = ["kumikit.terminal@^0.1"]
