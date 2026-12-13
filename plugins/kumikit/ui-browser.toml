@@ -1,0 +1,17 @@
+id = "kumikit.ui-browser"
+name = "Browser"
+description = "Preview web pages and local dev servers in a Browser view, pick elements into the composer, and let agents drive pages."
+repository = "https://github.com/kumikit/kumikit-plugin-workbench"
+license = "MIT"
+kind = ["ui"]
+
+[[versions]]
+version = "0.1.0"
+url = "https://github.com/kumikit/kumikit-plugin-workbench/releases/download/ui-browser-v0.1.0/kumikit.ui-browser-0.1.0.kkp"
+sha256 = "0b54b18db1b404be018ab6ee37f16ff19df30f6018a1d4918dd284177b7cf4d6"
+api = "^0.1.15"
+isolation = "inline"
+webview = true
+ports = true
+automate = true
+tools = ["back", "click", "forward", "navigate", "read", "reload", "screenshot", "type"]

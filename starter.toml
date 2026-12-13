@@ -14,4 +14,5 @@ ids = [
   "kumikit.ui-terminal",
   "kumikit.files",
   "kumikit.ui-files",
+  "kumikit.ui-browser",
 ]
