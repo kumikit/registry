@@ -1,0 +1,17 @@
+id = "kumikit.provider-codex"
+name = "Codex"
+description = "OpenAI Codex CLI over its native app-server stdio protocol."
+repository = "https://github.com/kumikit/kumikit-plugin-agents"
+license = "MIT"
+kind = ["provider"]
+
+[[versions]]
+version = "0.1.0"
+url = "https://github.com/kumikit/kumikit-plugin-agents/releases/download/provider-codex-v0.1.0/kumikit.provider-codex-0.1.0.kkp"
+sha256 = "1acca113007fcfb9a28059151c0cee398a2e6020e35c46fed96fef26a7a4f4e4"
+api = "^0.2"
+
+[versions.permissions]
+spawn = ["codex"]
+files = "none"
+tools = true
