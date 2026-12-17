@@ -26,3 +26,14 @@ api = "^0.2"
 spawn = ["opencode"]
 files = "none"
 tools = true
+
+[[versions]]
+version = "0.1.3"
+url = "https://github.com/kumikit/kumikit-plugin-agents/releases/download/provider-opencode-v0.1.3/kumikit.provider-opencode-0.1.3.kkp"
+sha256 = "6191b573e85ff8061880421f77b73b8d09f60743915a5def836636496be1c2e8"
+api = "^0.6"
+
+[versions.permissions]
+spawn = ["opencode"]
+files = "none"
+tools = true
