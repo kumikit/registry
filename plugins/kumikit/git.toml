@@ -24,3 +24,13 @@ api = "^0.2"
 [versions.permissions]
 spawn = ["git"]
 files = "none"
+
+[[versions]]
+version = "0.2.1"
+url = "https://github.com/kumikit/kumikit-plugin-git/releases/download/git-v0.2.1/kumikit.git-0.2.1.kkp"
+sha256 = "7ce91b489238ad68070f88808fa070865b86c31bed4540f6f1d99997b3f3962b"
+api = "^0.6"
+
+[versions.permissions]
+spawn = ["git"]
+files = "none"
