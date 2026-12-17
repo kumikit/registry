@@ -16,3 +16,15 @@ files = "none"
 client = ["threads.create", "threads.send", "workspaces.list"]
 workspaces = "all"
 schedules = true
+
+[[versions]]
+version = "0.2.0"
+url = "https://github.com/kumikit/kumikit-plugin-schedules/releases/download/schedules-v0.2.0/kumikit.schedules-0.2.0.kkp"
+sha256 = "0ca905bd9f6f9c1dfd9e200ee414b3cbe02cccdf1e83ec4be40ffdffad7b462c"
+api = "^0.6"
+
+[versions.permissions]
+files = "none"
+client = ["threads.create", "threads.send", "workspaces.list"]
+workspaces = "all"
+schedules = true
