@@ -13,3 +13,12 @@ api = "^0.2"
 
 [versions.permissions]
 files = "read-workspace"
+
+[[versions]]
+version = "0.1.1"
+url = "https://github.com/kumikit/kumikit-plugin-workbench/releases/download/files-v0.1.1/kumikit.files-0.1.1.kkp"
+sha256 = "38e69f3360f5deb5f30b0b73f1468c169c834164f6eb317726b6cb0b6e7cd615"
+api = "^0.6"
+
+[versions.permissions]
+files = "read-workspace"

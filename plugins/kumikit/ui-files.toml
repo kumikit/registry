@@ -12,3 +12,11 @@ sha256 = "505ba5f5af60a82c58175e3f11af1ff6495755005cff140f0010eba2026fed7a"
 api = "^0.1.12"
 isolation = "iframe"
 requires-core = ["kumikit.files@^0.1"]
+
+[[versions]]
+version = "0.1.1"
+url = "https://github.com/kumikit/kumikit-plugin-workbench/releases/download/ui-files-v0.1.1/kumikit.ui-files-0.1.1.kkp"
+sha256 = "4642a0fbaac62f95defa064cc3a2969c90146460574fa803e9cf847ff825044c"
+api = "^0.1.16"
+isolation = "iframe"
+requires-core = ["kumikit.files@^0.1"]
