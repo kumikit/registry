@@ -15,3 +15,14 @@ api = "^0.2"
 spawn = ["codex"]
 files = "none"
 tools = true
+
+[[versions]]
+version = "0.1.1"
+url = "https://github.com/kumikit/kumikit-plugin-agents/releases/download/provider-codex-v0.1.1/kumikit.provider-codex-0.1.1.kkp"
+sha256 = "3089d0a636333b98c169b6cb0e96117495ec1cd03df66917fb4330214ed8eac9"
+api = "^0.6"
+
+[versions.permissions]
+spawn = ["codex"]
+files = "none"
+tools = true

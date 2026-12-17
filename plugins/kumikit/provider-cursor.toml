@@ -26,3 +26,14 @@ api = "^0.2"
 spawn = ["cursor-agent"]
 files = "none"
 tools = true
+
+[[versions]]
+version = "0.1.3"
+url = "https://github.com/kumikit/kumikit-plugin-agents/releases/download/provider-cursor-v0.1.3/kumikit.provider-cursor-0.1.3.kkp"
+sha256 = "e4df43d2ef9e126e637089b53ad6068876edf9d8aab8af2421b2f5900a1868b8"
+api = "^0.6"
+
+[versions.permissions]
+spawn = ["cursor-agent"]
+files = "none"
+tools = true

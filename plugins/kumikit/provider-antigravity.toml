@@ -37,3 +37,14 @@ api = "^0.2"
 spawn = ["agy"]
 files = "none"
 tools = true
+
+[[versions]]
+version = "0.2.1"
+url = "https://github.com/kumikit/kumikit-plugin-agents/releases/download/provider-antigravity-v0.2.1/kumikit.provider-antigravity-0.2.1.kkp"
+sha256 = "d668824e086bfabdbc72d372007af440f2bdcb394c6c1fb0d7cba8e06f598c13"
+api = "^0.6"
+
+[versions.permissions]
+spawn = ["agy"]
+files = "none"
+tools = true

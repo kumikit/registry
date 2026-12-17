@@ -26,3 +26,14 @@ api = "^0.2"
 spawn = ["copilot"]
 files = "none"
 tools = true
+
+[[versions]]
+version = "0.1.3"
+url = "https://github.com/kumikit/kumikit-plugin-agents/releases/download/provider-copilot-v0.1.3/kumikit.provider-copilot-0.1.3.kkp"
+sha256 = "ac3bac6fb74e3f6e65a584b17fa6e4770832cc9f86700f94eca134569e00707f"
+api = "^0.6"
+
+[versions.permissions]
+spawn = ["copilot"]
+files = "none"
+tools = true
