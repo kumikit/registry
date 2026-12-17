@@ -15,3 +15,14 @@ api = "^0.2"
 network = ["api.github.com"]
 files = "none"
 secrets = ["github-token"]
+
+[[versions]]
+version = "0.2.0"
+url = "https://github.com/kumikit/kumikit-plugin-github/releases/download/github-v0.2.0/kumikit.github-0.2.0.kkp"
+sha256 = "dc7a9e91e68ef07b96009c0cd6b9efd3c1dadab2d5dc2da201b9833a3118eacb"
+api = "^0.6"
+
+[versions.permissions]
+network = ["api.github.com"]
+files = "none"
+secrets = ["github-token"]
