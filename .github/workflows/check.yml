@@ -33,7 +33,7 @@ jobs:
           path: base
           persist-credentials: false
       # Pinned to a kumikit release tag; update deliberately.
-      - uses: kumikit/kumikit/.github/actions/setup-kumikit@v0.2.0-nightly.20261213.1
+      - uses: kumikit/kumikit/.github/actions/setup-kumikit@v0.2.0-nightly.20261217
         with:
           tools: kumikit-registry
       - name: Check
