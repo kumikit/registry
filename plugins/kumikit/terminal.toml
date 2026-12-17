@@ -14,3 +14,13 @@ api = "^0.2"
 [versions.permissions]
 pty = ["$SHELL", "bash", "cmd.exe", "fish", "powershell", "pwsh", "sh", "zsh"]
 files = "none"
+
+[[versions]]
+version = "0.1.1"
+url = "https://github.com/kumikit/kumikit-plugin-workbench/releases/download/terminal-v0.1.1/kumikit.terminal-0.1.1.kkp"
+sha256 = "2cd248dae44eef222a886e095216e90ec38f4714efe9a56bead27f81f48e5df4"
+api = "^0.6"
+
+[versions.permissions]
+pty = ["$SHELL", "bash", "cmd.exe", "fish", "powershell", "pwsh", "sh", "zsh"]
+files = "none"
