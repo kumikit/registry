@@ -15,3 +15,14 @@ webview = true
 ports = true
 automate = true
 tools = ["back", "click", "forward", "navigate", "read", "reload", "screenshot", "type"]
+
+[[versions]]
+version = "0.1.1"
+url = "https://github.com/kumikit/kumikit-plugin-workbench/releases/download/ui-browser-v0.1.1/kumikit.ui-browser-0.1.1.kkp"
+sha256 = "f4c0fbbc5641b5ca57093df83c8a1c3015156c076c193fed9faf27f26ba83eb9"
+api = "^0.1.15"
+isolation = "inline"
+webview = true
+ports = true
+automate = true
+tools = ["back", "click", "forward", "navigate", "read", "reload", "screenshot", "type"]
