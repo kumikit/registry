@@ -12,3 +12,11 @@ sha256 = "2995709ec65f7b88af7db3d4755da6aa2c69464d553b7a5d7eea73a465baa72d"
 api = "^0.1.12"
 isolation = "iframe"
 requires-core = ["kumikit.terminal@^0.1"]
+
+[[versions]]
+version = "0.1.1"
+url = "https://github.com/kumikit/kumikit-plugin-workbench/releases/download/ui-terminal-v0.1.1/kumikit.ui-terminal-0.1.1.kkp"
+sha256 = "da5bc8f770bfac1ce846c7b68dfa96db0eb495ae83da70b0aa2dd9834febc89c"
+api = "^0.1.14"
+isolation = "iframe"
+requires-core = ["kumikit.terminal@^0.1"]
